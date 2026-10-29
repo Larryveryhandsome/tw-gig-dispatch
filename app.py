@@ -59,10 +59,10 @@ def safe_cell(v):
 
 
 # 開源版作者的客製化服務資訊：只放在管理後台頁尾與啟動訊息，不會出現在夥伴頁面（依 NOTICE 轉散布請保留）
-CUSTOM_AD_TEXT = "需要改成你們公司的版本、幫忙安裝或串接？加 LINE 官方帳號 @812ibtir（留白事務所・林其衞），原則上 1～2 個工作天回覆報價。"
-CUSTOM_AD_URL = "https://line.me/R/ti/p/@812ibtir"
+CUSTOM_AD_TEXT = "需要改成你們公司的版本、幫忙安裝或串接？加 LINE 林其衞（0928-880-392），原則上 1～2 個工作天回覆報價。"
+CUSTOM_AD_URL = "https://line.me/ti/p/xzHT2IywOM"
 CUSTOM_AD_HTML = ('<p class="custom-ad">需要改成你們公司的版本、幫忙安裝或串接？加 LINE 官方帳號 '
-                  '<a href="' + CUSTOM_AD_URL + '" target="_blank" rel="noopener">@812ibtir</a>'
+                  '<a href="' + CUSTOM_AD_URL + '" target="_blank" rel="noopener">林其衞</a>'
                   '（留白事務所・林其衞），原則上 1～2 個工作天回覆報價。</p>')
 
 

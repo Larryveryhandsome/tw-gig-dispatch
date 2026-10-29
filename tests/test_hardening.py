@@ -259,12 +259,12 @@ class AccessTest(unittest.TestCase):
         self.login()
         admin_html = self.c.get("/admin").get_data(as_text=True)
         self.assertIn('class="custom-ad"', admin_html)
-        self.assertIn("https://line.me/R/ti/p/@812ibtir", admin_html)
+        self.assertIn("https://line.me/ti/p/xzHT2IywOM", admin_html)
         self.assertIn("留白事務所・林其衞", admin_html)
         self.assertIn("custom-ad", self.c.get("/admin/login").get_data(as_text=True))
         worker_html = self.c.get(f"/w/{self.a}").get_data(as_text=True)
-        self.assertNotIn("812ibtir", worker_html)
-        self.assertNotIn("812ibtir", self.c.get("/").get_data(as_text=True))
+        self.assertNotIn("0928-880-392", worker_html)
+        self.assertNotIn("0928-880-392", self.c.get("/").get_data(as_text=True))
 
     def test_idor_other_workers_assignment(self):
         wa, wb = self.d.worker_by_code(self.a), self.d.worker_by_code(self.b)
