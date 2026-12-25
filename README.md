@@ -1,3 +1,11 @@
+<!-- 門面開始 -->
+<p align="center"><a href="#畫面"><img src="docs/cover.webp" alt="地推夥伴派工系統：派店、回報、算獎金，不用再對表格" width="100%"></a></p>
+
+<p align="center"><a href="#畫面"><img alt="先看畫面" src="https://img.shields.io/badge/%E2%96%B6%20%E5%85%88%E7%9C%8B%E7%95%AB%E9%9D%A2-1f5f7a?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+
+<p align="center"><sub>Assign shops by district, collect mobile visit reports, verify them and settle commissions.</sub></p>
+<!-- 門面結束 -->
+
 # tw-gig-dispatch｜地推／外包夥伴派工系統
 
 一群按件計酬的夥伴（工讀生、兼職地推、外包業務）去拜訪店家，你需要知道：**誰負責哪幾家、拜訪結果如何、這個月該付誰多少錢**。
@@ -25,6 +33,14 @@
 > 範例的店家、電話、地址都是虛構的。獎金規則是可調整的預設值；你和夥伴之間是承攬、居間還是僱傭，原則上依實際約定與工作情形認定，相關勞動、扣繳與申報義務請洽專業人士確認。
 
 ---
+
+<!-- 畫面開始 -->
+## 畫面
+
+<table><tr><td width="76%"><img src="docs/shot-desktop.webp" alt="電腦版畫面"></td><td width="24%"><img src="docs/shot-mobile.webp" alt="手機版畫面"></td></tr></table>
+
+<sub>畫面裡的店名、人名、地址、電話都是示範資料。</sub>
+<!-- 畫面結束 -->
 
 ## 適合誰
 
