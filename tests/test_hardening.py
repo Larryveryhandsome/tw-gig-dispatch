@@ -259,7 +259,7 @@ class AccessTest(unittest.TestCase):
         self.login()
         admin_html = self.c.get("/admin").get_data(as_text=True)
         self.assertIn('class="custom-ad"', admin_html)
-        self.assertIn("https://line.me/ti/p/xzHT2IywOM", admin_html)
+        self.assertIn("https://line.me/R/ti/p/%40141bvcds", admin_html)
         self.assertIn("留白事務所・林其衞", admin_html)
         self.assertIn("custom-ad", self.c.get("/admin/login").get_data(as_text=True))
         worker_html = self.c.get(f"/w/{self.a}").get_data(as_text=True)
